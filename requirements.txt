@@ -1,7 +1,7 @@
 python-telegram-bot
 torch
 torchvision
-opencv-python
+opencv-python-headless
 pillow
 realesrgan
-git+https://github.com/sberbank-ai/Real-ESRGAN.git
+basicsr
