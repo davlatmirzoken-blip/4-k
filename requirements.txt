@@ -1,7 +1,9 @@
+setuptools==69.5.1
+wheel
 python-telegram-bot
 torch
 torchvision
 opencv-python-headless
 pillow
-realesrgan
 basicsr
+realesrgan
